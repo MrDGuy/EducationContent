@@ -1,7 +1,8 @@
 ### @codeStart players set @s makecode 0
 ### @codeStop players set @s makecode 1
 
-### @hideIteration false 
+### @hideIteration true
+### @hideDone true
 ### @flyoutOnly 0
 ### @explicitHints 0
 ### @diffs true
