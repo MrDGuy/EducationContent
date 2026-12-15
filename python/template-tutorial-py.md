@@ -10,10 +10,10 @@
 
 ## Code Your Project
 Move and build with an ``||agent:agent||`` or ``||blocks:block||`` code.
-```typescript
-player.onChat("run", function () {
-	
-})
+```python
+def on_on_chat():
+    pass
+player.on_chat("run", on_on_chat)
 ```
 
 
