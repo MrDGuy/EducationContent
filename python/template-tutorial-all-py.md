@@ -17,92 +17,57 @@ player.on_chat("run", on_on_chat)
 ```
 
 
-```customts
-player.onChat("reset1234", function() {
-    let playerGround = positions.groundPosition(player.position())
-    let x = playerGround.getValue(Axis.X);
-    let y = 173;
-    let z = playerGround.getValue(Axis.Z);
-    blocks.fill(AIR, world(x - 32, y, z - 32), world(x + 32, y + 5, z + 32), FillOperation.Replace);
-    blocks.fill(AIR, world(x - 32, y+6, z - 32), world(x+32, y+11, z+32), FillOperation.Replace);
-    blocks.fill(AIR, world(x - 32, y + 12, z - 32), world(x + 32, y + 17, z + 32), FillOperation.Replace);
-    blocks.fill(AIR, world(x - 32, y + 18, z - 32), world(x + 32, y + 23, z + 32), FillOperation.Replace);
-    blocks.fill(GRASS, world(x - 32, y-1, z - 32), world(x + 32, y-1, z + 32), FillOperation.Replace);
-    blocks.fill(DIRT, world(x - 32, y-2, z - 32), world(x + 32, y-5, z + 32), FillOperation.Replace);
-    blocks.fill(STONE, world(x - 32, y - 6, z - 32), world(x + 32, y - 10, z + 32), FillOperation.Replace);
-    blocks.fill(STONE, world(x - 32, y - 11, z - 32), world(x + 32, y - 15, z + 32), FillOperation.Replace);
-})
-```
 ```ghost
-player.onChat("xyzabcdef", function (num1, num2) {
-	let playerGround = positions.groundPosition(player.position())
-	let firstPosition = pos(0,0,0);
+def on_on_chat2(num1, num2):
+    playerGround = positions.ground_position(player.position())
+    firstPosition = pos(0, 0, 0)
     player.teleport(pos(0, 0, 0))
-	let myPosition = player.position()
-	let newPosition = positions.add(
-    	pos(0, 0, 0),
-    	pos(0, 0, 0)
-    )
-    myPosition.getValue(Axis.X);
-    player.say(agent.getOrientation())
+    myPosition = player.position()
+    newPosition = positions.add(pos(0, 0, 0), pos(0, 0, 0))
+    myPosition.get_value(Axis.X)
+    player.say(agent.get_orientation())
     blocks.place(GRASS, pos(0, 0, 0))
-	let blockType = blocks.blockByName("IRON_SHOVEL");
-    blocks.fill(
-    GRASS,
-    posLocal(0, 0, 0),
-    world(0, 0, 0),
-    FillOperation.Replace
-    )
-    blocks.fill(
-    GRASS,
-    agent.getPosition(),
-    positions.add(
-    randpos(
-    pos(0, 0, 0),
-    pos(0, 0, 0)
-    ),
-    pos(0, 0, 0)
-    ),
-    FillOperation.Replace
-    )
-    agent.teleportToPlayer()
-	agent.teleport(pos(0, 0, 0), WEST)
-    count = agent.getItemCount(1)
-    agent.setAssist(PLACE_ON_MOVE, false)
+    blockType = blocks.block_by_name("IRON_SHOVEL")
+    blocks.fill(GRASS,
+        pos_local(0, 0, 0),
+        world(0, 0, 0),
+        FillOperation.REPLACE)
+    blocks.fill(GRASS,
+        agent.get_position(),
+        positions.add(randpos(pos(0, 0, 0), pos(0, 0, 0)), pos(0, 0, 0)),
+        FillOperation.REPLACE)
+    agent.teleport_to_player()
+    agent.teleport(pos(0, 0, 0), WEST)
+    count = agent.get_item_count(1)
+    agent.set_assist(PLACE_ON_MOVE, False)
     agent.move(FORWARD, 1)
     agent.place(FORWARD)
     agent.interact(FORWARD)
     agent.destroy(FORWARD)
     agent.till(FORWARD)
-    agent.collectAll()
+    agent.collect_all()
     agent.collect(IRON_SHOVEL)
-    player.say(agent.inspectBlock(FORWARD))
-    agent.setSlot(1)
-    agent.setItem(GRASS, 1, 1)
-    player.say(agent.getItemDetail(1))
-    for (let index = 0; index < 5; index++) {
-    	
-    }
-    while (true) {
-    	break;
-    }
+    player.say(agent.inspect_block(FORWARD))
+    agent.set_slot(1)
+    agent.set_item(GRASS, 1, 1)
+    player.say(agent.get_item_detail(1))
+    for index in range(5):
+        pass
+    while True:
+        break
     agent.turn(LEFT_TURN)
-	agent.turnLeft()
-	agent.turnRight()
-	let x = randint(1,100);
-	let y = randint(1,100);
-	if(!x==5||y!==5&&x>50)
-	{
-
-	}
+    agent.turn_left()
+    agent.turn_right()
+    x = randint(1, 100)
+    y = randint(1, 100)
+    if not (x == 5) or y != 5 and x > 50:
+        pass
     loops.pause(100)
-    if (agent.detect(AgentDetection.Block, FORWARD)) {
-    	
-    }
-    if (agent.detect(AgentDetection.Block, FORWARD) && (!(agent.detect(AgentDetection.Block, FORWARD)) || agent.detect(AgentDetection.Block, FORWARD))) {
-    	
-    } else {
-    	
-    }
-})
+    if agent.detect(AgentDetection.BLOCK, FORWARD):
+        pass
+    if agent.detect(AgentDetection.BLOCK, FORWARD) and (not (agent.detect(AgentDetection.BLOCK, FORWARD)) or agent.detect(AgentDetection.BLOCK, FORWARD)):
+        pass
+    else:
+        pass
+player.on_chat("xyzabcdef", on_on_chat2)
 ```
