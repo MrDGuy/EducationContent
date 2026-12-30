@@ -5,7 +5,7 @@
 ## Step 1
 Welcome your Agent!
 
-```typescript
+```spy
 loops.onStart()
 ```
 ```ghost
