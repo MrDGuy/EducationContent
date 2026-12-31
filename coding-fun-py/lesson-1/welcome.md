@@ -5,8 +5,8 @@
 ## Step 1
 Welcome your Agent!
 
-```spy
-loops.onStart()
+```python
+loops.on_start()
 ```
 ```ghost
 loops.onStart()
