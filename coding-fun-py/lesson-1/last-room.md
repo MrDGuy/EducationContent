@@ -11,9 +11,10 @@
 ## Step 1
 Program the Agent to reach the gold plate. You need to stay on your gold plate, while the Agent needs to stay on the other one. When done, press the **Play** button to compile the code. Go to Minecraft to run your code.
 ```spy
-player.onChat("last", function () {
-    //put your agent commands here
-})
+def on_on_chat():
+    # put the agent commands here.
+    pass
+player.on_chat("last", on_on_chat)
 ```
 
 ```ghost
