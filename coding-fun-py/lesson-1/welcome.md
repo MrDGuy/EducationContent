@@ -5,8 +5,8 @@
 ## Step 1
 Welcome your Agent!
 
-```python
-loops.on_start()
+```typescript
+loops.onStart()
 ```
 ```ghost
 loops.onStart()
