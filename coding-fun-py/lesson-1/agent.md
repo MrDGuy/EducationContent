@@ -4,8 +4,8 @@
 
 ## Step 1
 Welcome your Agent!
-```typescript
-loops.onStart()
+```python
+agent.move(FORWARD, 1)
 ```
 
 ```ghost
