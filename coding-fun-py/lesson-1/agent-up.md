@@ -4,7 +4,7 @@
 ### @hideIteration false 
 ### @flyoutOnly 1
 ### @explicitHints 1
-### @hideDone false
+### @hideDone true
 
 
 # Program the Agent to move up to the gold plate!
