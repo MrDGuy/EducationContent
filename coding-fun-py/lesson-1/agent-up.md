@@ -16,7 +16,7 @@ Use ``||player:on chat||`` and  ``||agent:agent move||`` commands to program the
 def on_on_chat():
     # put the agent commands here.
     pass
-player.on_chat("1", on_on_chat)
+player.on_chat("up", on_on_chat)
 ```
 
 ```ghost
