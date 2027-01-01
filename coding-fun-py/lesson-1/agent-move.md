@@ -22,10 +22,4 @@ def on_on_chat():
 player.on_chat("1", on_on_chat)
 ```
 
-```ghost
-player.onChat("1", function () {
-    agent.move(FORWARD, 1)
-    agent.turn(LEFT_TURN)
-})
 
-``` 
