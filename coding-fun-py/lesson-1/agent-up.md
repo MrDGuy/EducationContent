@@ -13,10 +13,10 @@
 Use ``||player:on chat||`` and  ``||agent:agent move||`` commands to program the Agent to move towards the gold plate. You can program the Agent to move **up**. When done, press the **Play** button to compile the code. Go to Minecraft to run your code in game.
 
 ```python
-def on_on_chat():
+def on_chat():
     # put the agent commands here.
     pass
-player.on_chat("up", on_on_chat)
+player.on_chat("up", on_chat)
 ```
 
 
