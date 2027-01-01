@@ -9,7 +9,5 @@ Welcome your Agent!
 ```python
 agent.move(FORWARD, 1)
 ```
-```ghost
-loops.onStart()
-```
+
 
