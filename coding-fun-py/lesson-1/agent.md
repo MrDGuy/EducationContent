@@ -9,6 +9,4 @@ Welcome your Agent!
 agent.move(FORWARD, 1)
 ```
 
-```ghost
-loops.onStart()
-```
+
