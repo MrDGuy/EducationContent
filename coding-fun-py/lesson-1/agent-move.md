@@ -16,10 +16,10 @@ Select an ``||player:on chat||`` command and rename it from **run** to **1**. Se
 You can change the number of steps your Agent will move by changing the number inside the ``||agent: agent move||`` block. You also can use an ``||agent: agent turn||`` block to turn the Agent to the left or right.
 
 ```python
-def on_on_chat():
+def on_chat():
     # put the agent commands here.
     pass
-player.on_chat("1", on_on_chat)
+player.on_chat("1", on_chat)
 ```
 
 
